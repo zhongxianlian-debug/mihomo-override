@@ -70,7 +70,7 @@ const rules = [
   // MB闷豹
   'DOMAIN,emby.zhouzhou00.dpdns.org,手动选择',
   // 墨云阁
-  'DOMAIN-SUFFIX,mobaiemby.site,手动选择',
+  'DOMAIN-SUFFIX,mobaiemby.site,直连',
   // 大西瓜emby
   'DOMAIN-SUFFIX,yuntv.de,直连',
 // 这只猫emby

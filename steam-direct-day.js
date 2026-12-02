@@ -66,8 +66,8 @@ const rules = [
   'DOMAIN-SUFFIX,dqx99999.shop,手动选择',
   //MB闷豹
   'DOMAIN,emby.zhouzhou00.dpdns.org,手动选择',
-  //墨云阁
-  'DOMAIN,er8mm.mobaiemby.site,手动选择',
+  // 墨云阁
+  'DOMAIN-SUFFIX,mobaiemby.site,直连',
   //大西瓜emby
   'DOMAIN-SUFFIX,yuntv.de,直连',
   //这只猫emby
