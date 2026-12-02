@@ -79,6 +79,13 @@ const rules = [
   //Starcore emby
   'DOMAIN,emby.staryuki.com,手动选择',
 
+  // 指定单个 IP 走直连
+  'IP-CIDR,154.26.240.234/32,直连,no-resolve',
+  'IP-CIDR,103.158.117.129/32,直连,no-resolve',
+
+  'RULE-SET,private,直连',
+  'RULE-SET,private_ip,直连,no-resolve',
+
   // 屏蔽海外 QUIC
   'AND,((NETWORK,UDP),(DST-PORT,443),(NOT,((OR,((RULE-SET,cn_additional),(RULE-SET,cn_ip,no-resolve)))))),REJECT',
   // WebRTC / STUN 常用探测端口拦截
@@ -86,12 +93,6 @@ const rules = [
   // WebRTC / STUN 域名关键字拦截
   'DOMAIN-KEYWORD,stun,REJECT',
 
-  // 指定单个 IP 走直连
-  'IP-CIDR,154.26.240.234/32,直连,no-resolve',
-  'IP-CIDR,103.158.117.129/32,直连,no-resolve',
-
-  'RULE-SET,private,直连',
-  'RULE-SET,private_ip,直连,no-resolve',
   'RULE-SET,games_cn,直连',
   'RULE-SET,epicgames,直连',
   'RULE-SET,nvidia_cn,直连',
@@ -767,10 +768,12 @@ function main(config) {
   ]) {
     for (const [rule, dns] of Object.entries(policy)) {
       const dnsList = Array.isArray(dns) ? dns : [dns];
-      if (dnsList.some((item) => commonDnsRegex.test(String(item)))) {
-        continue;
+      // 同一条规则优先保留节点专用 DNS，普通策略只补缺。
+      if (Object.prototype.hasOwnProperty.call(originalPolicyNameserver, rule)) continue;
+      const keptDns = dnsList.filter((item) => !commonDnsRegex.test(String(item)));
+      if (keptDns.length > 0) {
+        originalPolicyNameserver[rule] = Array.isArray(dns) ? keptDns : keptDns[0];
       }
-      originalPolicyNameserver[rule] = dns;
     }
   }
 
