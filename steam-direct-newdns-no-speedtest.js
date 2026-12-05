@@ -87,6 +87,8 @@ const rules = [
   'RULE-SET,private,直连',
   'RULE-SET,private_ip,直连,no-resolve',
 
+  'DOMAIN,zzm.cf99.dpdns.org,直连',
+
   // 屏蔽海外 QUIC
   'AND,((NETWORK,UDP),(DST-PORT,443),(NOT,((OR,((RULE-SET,cn_additional),(RULE-SET,cn_ip,no-resolve)))))),REJECT',
   // WebRTC / STUN 常用探测端口拦截
