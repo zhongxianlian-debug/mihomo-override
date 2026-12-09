@@ -10,6 +10,8 @@ Mihomo（Clash Meta）配置覆写脚本仓库，按使用时段分为晚高峰�
 | `steam-direct-day-newdns.js` | **白天新版 DNS 版**：白天版 + 新版 DNS 架构（全量 Fake-IP + direct-nameserver 回源解析 + 纯净黑名单） |
 | `steam-direct-newdns-no-speedtest.js` | **晚高峰新版 DNS · 无自动测速版**：同晚高峰新版 DNS，但策略组不做自动健康检查/测速 |
 | `steam-direct-day-newdns-no-speedtest.js` | **白天新版 DNS · 无自动测速版**：同白天新版 DNS，但策略组不做自动健康检查/测速 |
+| [steam-direct-newdns-no-speedtest-desktop.js](./steam-direct-newdns-no-speedtest-desktop.js) | **晚高峰新版 DNS · 无自动测速 · 电脑版**，屏蔽 `play.googleapis.com` |
+| [steam-direct-day-newdns-no-speedtest-desktop.js](./steam-direct-day-newdns-no-speedtest-desktop.js) | **白天新版 DNS · 无自动测速 · 电脑版**，屏蔽 `play.googleapis.com` |
 | `steam-direct.js` | **晚高峰版**：WebRTC 防泄漏 + 自定义域名/IP 直连 + Steam 下载 CDN 直连分流 |
 | `steam-direct-day.js` | **白天版**：内容照搬晚高峰版，后续可单独调整白天策略 |
 
@@ -72,6 +74,34 @@ jsDelivr CDN（国内推荐）：
 
 ```
 https://cdn.jsdelivr.net/gh/zhongxianlian-debug/mihomo-override@main/steam-direct-day-newdns-no-speedtest.js
+```
+
+### 晚高峰新版 DNS · 无自动测速 · 电脑版
+
+GitHub 官方 Raw：
+
+```
+https://raw.githubusercontent.com/zhongxianlian-debug/mihomo-override/main/steam-direct-newdns-no-speedtest-desktop.js
+```
+
+jsDelivr CDN（国内推荐）：
+
+```
+https://cdn.jsdelivr.net/gh/zhongxianlian-debug/mihomo-override@main/steam-direct-newdns-no-speedtest-desktop.js
+```
+
+### 白天新版 DNS · 无自动测速 · 电脑版
+
+GitHub 官方 Raw：
+
+```
+https://raw.githubusercontent.com/zhongxianlian-debug/mihomo-override/main/steam-direct-day-newdns-no-speedtest-desktop.js
+```
+
+jsDelivr CDN（国内推荐）：
+
+```
+https://cdn.jsdelivr.net/gh/zhongxianlian-debug/mihomo-override@main/steam-direct-day-newdns-no-speedtest-desktop.js
 ```
 
 ### 晚高峰版
