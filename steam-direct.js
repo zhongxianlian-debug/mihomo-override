@@ -60,7 +60,7 @@ const rules = [
   // 步兵营地
   'DOMAIN-SUFFIX,111449.xyz,手动选择',
   // 折纸
-  'DOMAIN-SUFFIX,origamiart.uk,手动选择',
+  'DOMAIN-SUFFIX,origamiart.fun,手动选择',
   // 龙宫
   'DOMAIN,dragon.wybcs.work,手动选择',
   // 流光画廊 emby
