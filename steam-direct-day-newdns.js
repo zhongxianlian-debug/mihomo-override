@@ -118,8 +118,6 @@ const rules = [
   'DOMAIN-SUFFIX,xiaoheixh.de,直连',
   // chef emby
   'DOMAIN-SUFFIX,thxnk.cc,直连',
-  // 折纸 CDN
-  'DOMAIN-SUFFIX,zhezhi.art,直连',
 ];
 
 const ruleProviderCommonDomain = {
