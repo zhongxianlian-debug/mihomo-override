@@ -917,6 +917,7 @@ function main(config) {
   // =============================
 
   newConfig.rules = [
+    'IP-CIDR,142.250.0.0/15,手动选择,no-resolve',
     'RULE-SET,github,手动选择',
     ...finalRules,
     'RULE-SET,gfw,手动选择',
